@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#120f0d" />
+  <meta name="description" content="Moonlight Café — coffee, desserts and slow moments." />
+  <title>Moonlight Café | Coffee & Slow Moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+:root{--bg:#120f0d;--panel:#1c1713;--cream:#f4eadb;--muted:#b7a99a;--orange:#d68b54;--line:#3b3028}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}.noise{position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}.site-header{height:88px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;position:relative;z-index:20}.brand{font-size:14px;letter-spacing:2px;font-weight:700;color:var(--cream);text-decoration:none;display:flex;align-items:center;gap:8px}.brand>span:last-child{color:var(--orange);margin-left:-7px}.brand-mark{font-size:24px;color:var(--orange)}.nav-links{display:flex;gap:38px}.nav-links a,.text-link{color:#d3c6b8;text-decoration:none;font-size:12px}.nav-links a:hover,.text-link:hover{color:var(--orange)}.header-cta{border:1px solid #8c6d54;padding:12px 17px;color:var(--cream);font-size:11px;text-decoration:none;letter-spacing:.5px}.header-cta span,.button span{margin-left:18px;color:var(--orange)}.menu-toggle{display:none;background:none;border:0;color:var(--cream);font-size:24px}.hero{min-height:690px;padding:78px 7vw 65px;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;position:relative;overflow:hidden}.hero-copy{position:relative;z-index:2;padding-bottom:30px}.eyebrow{font-size:9px;letter-spacing:2.5px;color:var(--orange);font-weight:700}.eyebrow span,.live-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--orange);margin-right:9px;box-shadow:0 0 12px var(--orange)}h1,h2{font-family:'Playfair Display',serif;font-weight:500;letter-spacing:-2px}h1{font-size:clamp(58px,7vw,100px);line-height:.98;margin:26px 0}h1 em,h2 em{color:var(--orange);font-weight:500}.hero-text{color:var(--muted);max-width:360px;font-size:13px;line-height:1.9}.hero-actions{display:flex;align-items:center;gap:30px;margin-top:34px}.button{display:inline-block;padding:16px 21px;text-decoration:none;font-size:11px;letter-spacing:.4px}.button-primary{background:var(--orange);color:#1a100a}.button-primary span{color:#29170c}.text-link{border-bottom:1px solid #80664f;padding-bottom:8px}.hero-note{display:flex;align-items:center;gap:14px;margin-top:65px;color:#9f9284;font-size:9px;line-height:1.6}.hero-note strong{color:var(--cream);font-size:10px}.avatars{display:flex;padding-left:5px}.avatars b{width:27px;height:27px;border-radius:50%;border:2px solid var(--bg);margin-left:-5px;background:#76523c;display:grid;place-items:center;font-size:9px;color:#fff}.avatars b:nth-child(2){background:#a66e4b}.avatars b:nth-child(3){background:#554638}.hero-visual{height:540px;position:relative;display:grid;place-items:center}.hero-visual:before{content:'';position:absolute;width:390px;height:390px;background:#b66d3822;filter:blur(90px);border-radius:50%}.orbit{position:absolute;border:1px solid #b9825830;border-radius:50%;width:470px;height:470px;transform:rotate(-22deg) scaleY(.48)}.orbit-two{width:570px;height:570px;transform:rotate(55deg) scaleY(.48);border-color:#b982581c}.scene-label{position:absolute;top:24px;left:12%;font-size:8px;letter-spacing:2px;color:#b6a494}.live-dot{width:5px;height:5px}#coffee-scene{width:100%;height:100%;position:relative;z-index:1;cursor:grab}#coffee-scene:active{cursor:grabbing}.floating-tag{position:absolute;z-index:2;font-size:8px;line-height:1.7;letter-spacing:2px;color:#bca58e}.floating-tag strong{font-size:11px;color:var(--cream)}.tag-top{top:20%;right:3%}.tag-bottom{bottom:18%;left:0}.visual-caption{position:absolute;bottom:20px;right:4%;font-size:8px;letter-spacing:2px;color:#88796a}.visual-caption span{color:var(--orange);padding:0 8px}.scroll-cue{position:absolute;bottom:26px;left:7vw;color:#9c8d7e;font-size:8px;letter-spacing:2px;text-decoration:none}.scroll-cue span{color:var(--orange);margin-left:14px}.ticker{overflow:hidden;background:var(--orange);color:#21150e;padding:15px 0;white-space:nowrap;font-size:10px;font-weight:700;letter-spacing:3px}.ticker div{min-width:max-content;animation:marquee 28s linear infinite}.ticker i{font-style:normal;padding:0 35px}.section{padding:110px 10vw}.section-kicker{font-size:9px;letter-spacing:2px;color:#8e7d6c;margin-bottom:52px}.story-grid,.section-heading,.visit-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:10%;align-items:end}h2{font-size:clamp(43px,5vw,68px);line-height:1.08;margin:18px 0 28px}.story-copy{color:var(--muted);font-size:13px;line-height:2;max-width:390px}.underlined-link{display:inline-block;color:var(--cream);font-size:11px;text-decoration:none;border-bottom:1px solid #8e6d50;padding-bottom:10px;margin-top:15px}.underlined-link span{color:var(--orange);margin-left:20px}.story-image{height:440px;margin-top:65px;position:relative;overflow:hidden}.story-image img,.menu-photo img,.experience-image img{width:100%;height:100%;object-fit:cover;filter:brightness(.68)}.image-overlay{position:absolute;z-index:2;left:7%;bottom:10%;display:flex;flex-direction:column;gap:15px}.image-overlay span{font-size:8px;letter-spacing:2px;color:#f1c49e}.image-overlay strong{font-family:'Playfair Display';font-size:40px;font-weight:500;line-height:1.1}.image-stamp{position:absolute;right:7%;top:12%;z-index:2;border:1px solid #f4eadb99;border-radius:50%;width:90px;height:90px;display:grid;place-content:center;text-align:center;font-family:'Playfair Display';font-size:17px;transform:rotate(12deg)}.image-stamp small{font-size:10px}.menu-section{background:#e9dfd1;color:#201812}.menu-section .section-kicker{color:#8b725d}.section-heading{margin-bottom:45px}.section-heading .eyebrow{color:#9b6845}.section-heading>p{color:#76695e;font-size:12px;line-height:1.9;max-width:230px;padding-bottom:15px}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.menu-card{min-width:0}.menu-photo{height:280px;position:relative;overflow:hidden;background:#c7b8a7}.menu-photo img{filter:none;transition:transform .6s}.menu-card:hover img{transform:scale(1.06)}.menu-photo span{position:absolute;top:15px;left:15px;background:#211811;color:#f0dfca;padding:8px 10px;font-size:8px;letter-spacing:1.5px}.menu-meta{display:flex;justify-content:space-between;align-items:center;margin-top:20px}.menu-meta h3{font-family:'Playfair Display';font-weight:500;font-size:20px;margin:0}.menu-meta b{font-size:12px;color:#9a603b}.menu-card>p{font-size:11px;color:#7c6f63;line-height:1.7}.menu-footnote{font-size:9px;color:#8b7c6e;margin-top:35px}.experience{display:grid;grid-template-columns:1fr 1fr;min-height:570px;background:#211a15}.experience-image{min-height:570px}.experience-copy{padding:90px 12%;align-self:center}.experience-copy .section-kicker{margin-bottom:45px}.experience-copy .eyebrow{margin:0}.experience-copy h2{font-size:clamp(42px,4.5vw,62px)}.experience-copy>p:not(.eyebrow){color:var(--muted);font-size:12px;line-height:2;max-width:350px;margin-bottom:30px}.button-light{border:1px solid #9c7b5f;color:var(--cream)}.button-light span{color:var(--orange)}.visit{padding-bottom:130px}.visit-grid{align-items:start}.visit-intro{font-size:12px;color:var(--muted);margin-top:30px}.visit-details{display:grid;grid-template-columns:1fr 1fr;gap:35px 25px;padding-top:10px}.visit-details>div span{font-size:8px;letter-spacing:2px;color:var(--orange)}.visit-details>div p{font-size:11px;line-height:1.9;color:#c8b9a9}.visit-details .button{grid-column:1/-1;justify-self:start}.visit-details a{color:inherit;text-decoration:none}.visit-details a:hover{color:var(--orange)}footer{border-top:1px solid var(--line);padding:35px 7vw;display:flex;align-items:center;justify-content:space-between}footer p{font-size:10px;color:#938476}footer>span{font-size:8px;letter-spacing:1px;color:#76695e}@keyframes marquee{to{transform:translateX(-50%)}}@media(max-width:800px){.site-header{height:72px;padding:0 6vw}.menu-toggle{display:block;order:3}.header-cta{display:none}.nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:#1b1511;padding:25px 7vw;flex-direction:column;gap:22px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.hero{grid-template-columns:1fr;padding:65px 7vw 70px}.hero-copy{padding-bottom:0}.hero-visual{height:430px;margin-top:10px}.hero-note{margin-top:40px}.scroll-cue{bottom:20px}.section{padding:80px 7vw}.story-grid,.section-heading,.visit-grid{grid-template-columns:1fr;gap:15px}.story-copy{max-width:520px}.story-image{height:340px;margin-top:40px}.menu-grid{grid-template-columns:1fr 1fr}.menu-card:last-child{grid-column:1/-1;max-width:calc(50% - 12px)}.menu-photo{height:230px}.experience{grid-template-columns:1fr}.experience-image{min-height:350px;height:350px}.experience-copy{padding:70px 8vw}.visit-details{padding-top:25px}footer{padding:30px 7vw;gap:18px;flex-wrap:wrap}footer p{order:3;width:100%;margin:0}}@media(max-width:480px){h1{font-size:62px}.hero-visual{height:350px}.orbit{width:330px;height:330px}.orbit-two{width:410px;height:410px}.tag-top{right:0}.tag-bottom{left:0}.visual-caption{font-size:6px}.hero-actions{gap:18px}.button{padding:14px 15px}.text-link{font-size:10px}.menu-grid{grid-template-columns:1fr}.menu-card:last-child{grid-column:auto;max-width:none}.menu-photo{height:270px}.visit-details{grid-template-columns:1fr 1fr;gap:25px 12px}.image-overlay strong{font-size:32px}.story-image{height:290px}.section{padding:70px 7vw}footer>span{font-size:7px}}
+
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">✳</span> MOONLIGHT<span>CAFÉ</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#story">Our story</a><a href="#menu">Menu</a><a href="#experience">Experience</a><a href="#visit">Find us</a>
+    </nav>
+    <a class="header-cta" href="#visit">Book a table <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> COFFEE • COMMUNITY • COMFORT</p>
+        <h1>A little more<br><em>magic</em> in your<br>everyday.</h1>
+        <p class="hero-text">Slow mornings, beautifully brewed coffee, and something sweet waiting just for you.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Explore the menu <span>↗</span></a>
+          <a class="text-link" href="#story">Discover our story <span>↓</span></a>
+        </div>
+        <div class="hero-note"><div class="avatars"><b>J</b><b>A</b><b>M</b></div><span><strong>Made with love</strong><br>for your everyday rituals</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="scene-label"><span class="live-dot"></span> YOUR NEW HAPPY PLACE</div>
+        <canvas id="coffee-scene" aria-label="Interactive 3D coffee cup"></canvas>
+        <div class="floating-tag tag-top">FRESHLY<br><strong>BREWED</strong></div>
+        <div class="floating-tag tag-bottom">A MOMENT<br>TO YOURSELF ✦</div>
+        <div class="visual-caption">EST. 2024 <span>—</span> BREWED WITH INTENTION</div>
+      </div>
+      <a class="scroll-cue" href="#story">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="ticker" aria-label="Cafe highlights"><div>GOOD COFFEE <i>✳</i> GOOD PEOPLE <i>✳</i> GREAT MOMENTS <i>✳</i> GOOD COFFEE <i>✳</i> GOOD PEOPLE <i>✳</i> GREAT MOMENTS <i>✳</i></div></section>
+
+    <section class="story section" id="story">
+      <div class="section-kicker">01 / THE FEELING</div>
+      <div class="story-grid">
+        <div><p class="eyebrow">MORE THAN JUST A CUP</p><h2>Come as you are.<br><em>Stay a little longer.</em></h2></div>
+        <div class="story-copy"><p>We believe the best things happen when you slow down. Moonlight Café is your cosy corner for thoughtful coffee, warm conversations, and little moments that turn into lovely memories.</p><a class="underlined-link" href="#visit">A seat is waiting for you <span>↗</span></a></div>
+      </div>
+      <div class="story-image">
+        <div class="image-overlay"><span>THE ART OF SLOWING DOWN</span><strong>Take a breath.<br>Take a sip.</strong></div>
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=85" alt="Warmly lit coffee shop interior">
+        <div class="image-stamp">SIP<br><small>·</small><br>SMILE</div>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-kicker">02 / GOOD THINGS</div>
+      <div class="section-heading"><div><p class="eyebrow">MADE FRESH, JUST FOR YOU</p><h2>A menu worth<br><em>waking up for.</em></h2></div><p>Little indulgences, carefully crafted. Find your new favourite.</p></div>
+      <div class="menu-grid">
+        <article class="menu-card"><div class="menu-photo"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85" alt="Iced latte"><span>BESTSELLER</span></div><div class="menu-meta"><h3>Cloud Nine Latte</h3><b>₹220</b></div><p>Double espresso, silky milk, a cloud of foam.</p></article>
+        <article class="menu-card"><div class="menu-photo"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85" alt="Espresso coffee"><span>THE CLASSIC</span></div><div class="menu-meta"><h3>Midnight Espresso</h3><b>₹160</b></div><p>Bold, balanced, and beautifully uncomplicated.</p></article>
+        <article class="menu-card"><div class="menu-photo"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Chocolate cake"><span>BAKED DAILY</span></div><div class="menu-meta"><h3>Chocolate Reverie</h3><b>₹260</b></div><p>Rich chocolate layers with a soft ganache finish.</p></article>
+        <article class="menu-card"><div class="menu-photo"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85" alt="Fresh butter croissant"><span>FRESH FROM THE OVEN</span></div><div class="menu-meta"><h3>Butter Bliss Croissant</h3><b>₹180</b></div><p>Flaky, golden pastry with a rich buttery centre.</p></article>
+        <article class="menu-card"><div class="menu-photo"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=85" alt="Avocado toast with egg"><span>BRUNCH FAVOURITE</span></div><div class="menu-meta"><h3>Sunrise Avocado Toast</h3><b>₹290</b></div><p>Sourdough toast, creamy avocado, herbs and a sunny-side egg.</p></article>
+        <article class="menu-card"><div class="menu-photo"><img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=900&q=85" alt="Stack of pancakes with berries"><span>WEEKEND SPECIAL</span></div><div class="menu-meta"><h3>Berry Cloud Pancakes</h3><b>₹280</b></div><p>Fluffy pancakes topped with berries and maple syrup.</p></article>
+        <article class="menu-card"><div class="menu-photo"><img src="https://images.unsplash.com/photo-1553909489-cd47e0ef937f?auto=format&fit=crop&w=900&q=85" alt="Grilled sandwich"><span>CAFÉ CLASSIC</span></div><div class="menu-meta"><h3>Garden Melt Sandwich</h3><b>₹240</b></div><p>Grilled sourdough filled with cheese and fresh garden vegetables.</p></article>
+        <article class="menu-card"><div class="menu-photo"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85" alt="Freshly baked pizza"><span>SHARE A SLICE</span></div><div class="menu-meta"><h3>Golden Hour Pizza</h3><b>₹340</b></div><p>Thin crust, melted cheese, tomato and fresh basil.</p></article>
+        <article class="menu-card"><div class="menu-photo"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=85" alt="Ice cream dessert"><span>SWEET FINISH</span></div><div class="menu-meta"><h3>Velvet Scoop Sundae</h3><b>₹210</b></div><p>Vanilla ice cream, chocolate drizzle and crunchy toppings.</p></article>
+      </div>
+      <p class="menu-footnote">A little heads-up: menu and prices are sample content. Update them before publishing.</p>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience-image"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1400&q=85" alt="Cosy cafe counter"></div>
+      <div class="experience-copy"><div class="section-kicker">03 / YOUR SPACE</div><p class="eyebrow">NOT JUST A COFFEE RUN</p><h2>Make room for<br><em>your kind of day.</em></h2><p>Catch up with a friend, finish that chapter, or simply watch the world go by. There's a corner here with your name on it.</p><a class="button button-light" href="#visit">Come say hello <span>↗</span></a></div>
+    </section>
+
+    <section class="visit section" id="visit">
+      <div class="section-kicker">04 / DROP BY</div><div class="visit-grid">
+        <div><p class="eyebrow">WE'LL PUT THE KETTLE ON</p><h2>Your table.<br><em>Your moment.</em></h2><p class="visit-intro">Come in for the coffee. Stay for the feeling.</p></div>
+        <div class="visit-details"><div><span>FIND US</span><p>Tirupati<br>Andhra pradesh, India</p></div><div><span>OPENING HOURS</span><p>Mon – Sun<br>9:00 AM – 10:00 PM</p></div><div><span>SAY HELLO</span><p><a href="mailto:mlvarun07@gmail.com">mlvarun07@gmail.com</a><br><a href="tel:+919502472006">+91 9502472006</a></p></div><a class="button button-primary" href="mailto:mlvarun07@gmail.com?subject=Table%20reservation">Reserve your table <span>↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">✳</span> MOONLIGHT<span>CAFÉ</span></a><p>Good coffee. Soft moments. Always.</p><span>© 2026 MOONLIGHT CAFÉ</span></footer>
+  <script type="module">
+import * as THREE from 'three';
+
+// Interactive 3D coffee cup — drag to rotate, scroll to zoom.
+const canvas = document.querySelector('#coffee-scene');
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 100);
+camera.position.set(0, 1.2, 7.2);
+
+const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+scene.add(new THREE.HemisphereLight(0xffe4c4, 0x24130d, 2.1));
+const keyLight = new THREE.DirectionalLight(0xffd0a1, 3.2);
+keyLight.position.set(4, 6, 5);
+keyLight.castShadow = true;
+scene.add(keyLight);
+const rimLight = new THREE.PointLight(0xd87942, 35, 12);
+rimLight.position.set(-3, 1, -2);
+scene.add(rimLight);
+
+const cup = new THREE.Group();
+scene.add(cup);
+
+const ceramic = new THREE.MeshStandardMaterial({ color: 0xe9d9c5, roughness: 0.22, metalness: 0.04 });
+const darkCoffee = new THREE.MeshStandardMaterial({ color: 0x32170d, roughness: 0.18 });
+const gold = new THREE.MeshStandardMaterial({ color: 0xb87943, metalness: 0.72, roughness: 0.23 });
+
+// Tapered cup body, saucer and coffee surface.
+const cupGeometry = new THREE.CylinderGeometry(1.05, 0.78, 1.45, 96, 1, true);
+const cupBody = new THREE.Mesh(cupGeometry, ceramic);
+cupBody.position.y = 0.15;
+cupBody.castShadow = true;
+cup.add(cupBody);
+
+const bottom = new THREE.Mesh(new THREE.CircleGeometry(0.78, 96), ceramic);
+bottom.rotation.x = -Math.PI / 2;
+bottom.position.y = -0.575;
+cup.add(bottom);
+
+const coffee = new THREE.Mesh(new THREE.CircleGeometry(1.035, 96), darkCoffee);
+coffee.rotation.x = -Math.PI / 2;
+coffee.position.y = 0.88;
+cup.add(coffee);
+
+const rim = new THREE.Mesh(new THREE.TorusGeometry(1.045, 0.055, 16, 100), gold);
+rim.rotation.x = Math.PI / 2;
+rim.position.y = 0.89;
+cup.add(rim);
+
+const handle = new THREE.Mesh(new THREE.TorusGeometry(0.48, 0.105, 24, 80), ceramic);
+handle.position.set(1.12, 0.2, 0);
+handle.rotation.y = Math.PI / 2;
+cup.add(handle);
+
+const saucer = new THREE.Mesh(new THREE.CylinderGeometry(1.45, 1.35, 0.12, 96), ceramic);
+saucer.position.y = -0.68;
+saucer.receiveShadow = true;
+cup.add(saucer);
+
+const saucerLine = new THREE.Mesh(new THREE.TorusGeometry(1.37, 0.018, 12, 100), gold);
+saucerLine.rotation.x = Math.PI / 2;
+saucerLine.position.y = -0.60;
+cup.add(saucerLine);
+
+// Coffee crema detail.
+const crema = new THREE.Mesh(new THREE.TorusGeometry(0.28, 0.025, 12, 60), new THREE.MeshStandardMaterial({color:0xb87943, roughness:0.5}));
+crema.rotation.x = Math.PI / 2;
+crema.position.set(-0.18, 0.895, 0.1);
+cup.add(crema);
+
+const platform = new THREE.Mesh(new THREE.CircleGeometry(2.25, 80), new THREE.MeshBasicMaterial({color:0x8e5736, transparent:true, opacity:0.08}));
+platform.rotation.x = -Math.PI/2;
+platform.position.y = -0.78;
+scene.add(platform);
+
+let pointerDown = false, previousX = 0, previousY = 0, targetRotationY = -0.35, targetRotationX = 0;
+canvas.addEventListener('pointerdown', e => { pointerDown = true; previousX = e.clientX; previousY = e.clientY; canvas.setPointerCapture(e.pointerId); });
+canvas.addEventListener('pointerup', () => pointerDown = false);
+canvas.addEventListener('pointermove', e => {
+  if (!pointerDown) return;
+  targetRotationY += (e.clientX - previousX) * 0.008;
+  targetRotationX += (e.clientY - previousY) * 0.004;
+  targetRotationX = Math.max(-0.35, Math.min(0.35, targetRotationX));
+  previousX = e.clientX; previousY = e.clientY;
+});
+canvas.addEventListener('wheel', e => { camera.position.z = Math.max(5.4, Math.min(9, camera.position.z + e.deltaY * 0.004)); }, {passive:true});
+
+function resize() {
+  const width = canvas.clientWidth, height = canvas.clientHeight;
+  renderer.setSize(width, height, false);
+  camera.aspect = width / height;
+  camera.updateProjectionMatrix();
+}
+window.addEventListener('resize', resize);
+resize();
+
+const clock = new THREE.Clock();
+function animate() {
+  requestAnimationFrame(animate);
+  const t = clock.getElapsedTime();
+  cup.rotation.y += (targetRotationY - cup.rotation.y) * 0.06;
+  cup.rotation.x += (targetRotationX - cup.rotation.x) * 0.06;
+  if (!pointerDown) targetRotationY += 0.0015;
+  cup.position.y = Math.sin(t * 1.1) * 0.09;
+  renderer.render(scene, camera);
+}
+animate();
+
+// Mobile navigation.
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav-links');
+toggle.addEventListener('click', () => {
+  const opened = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(opened));
+});
+nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  toggle.setAttribute('aria-expanded', 'false');
+}));
+
+  </script>
+</body>
+</html>
